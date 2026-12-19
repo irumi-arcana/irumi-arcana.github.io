@@ -3,13 +3,13 @@
    和の静けさ：生成り × 深い藍・墨 × 金箔のアクセント／明朝で統一
    ===================================================================== */
 :root {
-  --kinari: #f4efe4;
-  --kinari-deep: #ebe3d3;
-  --paper: #fbf8f1;
-  --sumi: #2a2926;
-  --sumi-soft: #57534b;
-  --ai: #1b2338;
-  --ai-deep: #121828;
+  --kinari: #f6f0e8;
+  --kinari-deep: #eee4d8;
+  --paper: #fdfaf5;
+  --sumi: #2c2430;
+  --sumi-soft: #5a4f5c;
+  --ai: #2b1a3c;
+  --ai-deep: #170c21;
   --gold: #b0904f;
   --gold-light: #d9c18c;
   --line-green: #2f8f5b;
@@ -36,7 +36,7 @@ a { color: inherit; }
 /* ---------- 0. ファーストビュー ---------- */
 .fv {
   background:
-    radial-gradient(120% 70% at 50% 0%, rgba(217,193,140,.10), transparent 60%),
+    radial-gradient(120% 70% at 50% 0%, rgba(238,179,162,.12), transparent 60%),
     linear-gradient(180deg, var(--ai) 0%, var(--ai-deep) 100%);
   color: #efe8d8;
   text-align: center;
@@ -51,7 +51,7 @@ a { color: inherit; }
 .fv-bg.is-loaded { opacity: .38; }
 .fv::after {
   content: ""; position: absolute; inset: 0;
-  background: linear-gradient(180deg, rgba(18,24,40,.55) 0%, rgba(18,24,40,.35) 40%, rgba(18,24,40,.85) 100%);
+  background: linear-gradient(180deg, rgba(23,12,33,.55) 0%, rgba(23,12,33,.35) 40%, rgba(23,12,33,.85) 100%);
 }
 .fv-inner { position: relative; z-index: 1; max-width: var(--w); margin: 0 auto; width: 100%; }
 .fv-badge { margin-bottom: 2.4rem; }
@@ -442,7 +442,7 @@ p, h1, h2 { word-break: auto-phrase; }
 }
 .chat-bar {
   display: flex; align-items: center; gap: .6rem;
-  background: #24324f; color: #fff;
+  background: #2b1a3c; color: #fff;
   padding: .75rem 1rem; font-size: .9rem;
 }
 .chat-back { font-size: 1.3rem; line-height: 1; opacity: .8; }
@@ -473,3 +473,21 @@ p, h1, h2 { word-break: auto-phrase; }
 .photo { display: block; width: 9.5rem; height: 7rem; border-radius: .9rem; background: #ddd center / cover no-repeat; }
 .mz-photo { filter: blur(2.5px); }
 .chat-fig figcaption { text-align: right; font-size: .7rem; color: var(--sumi-soft); margin-top: .7rem; }
+
+/* ---------- 第3版：章の冒頭の一文・強調 ---------- */
+:root { --rose: #eeb3a2; --purple-soft: #4a2f63; }
+.lead-strong {
+  font-weight: 600;
+  color: var(--ai);
+  font-size: 1.04em;
+  line-height: 2;
+}
+.chapter .prose .lead-strong {
+  padding: 1.1rem 0 1.2rem 1rem;
+  border-left: 2px solid var(--gold);
+}
+.toc { background: linear-gradient(180deg, var(--ai) 0%, var(--ai-deep) 100%); }
+.toc-num { border-color: var(--rose); color: var(--rose); }
+.toc-list a::after { color: var(--rose); }
+.tag-shift { background: var(--ai); border-color: var(--ai); }
+.chat { background: #b6a6cf; }
