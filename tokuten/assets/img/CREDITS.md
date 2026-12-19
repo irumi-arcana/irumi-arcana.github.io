@@ -8,7 +8,6 @@
 |---|---|---|---|
 | fv.jpg | ファーストビュー（背景） | 窓辺のキャンドルと冬の景色 | https://www.pexels.com/photo/29629687/ |
 | intro-a.jpg | はじめに | 窓辺に立つ女性の後ろ姿 | https://www.pexels.com/photo/16099197/ |
-| ch1-a.jpg | 第1章 | カップを手渡す手 | https://www.pexels.com/photo/6634296/ |
 | （HTML） | 第1章 | LINE風トークのイメージ（モザイク） | ― |
 | ch2-a.jpg | 第2章 | 夜の窓辺のシルエット | https://www.pexels.com/photo/20887178/ |
 | ch2-b.jpg | 第2章 | スマホを持つ手 | https://www.pexels.com/photo/6183904/ |
@@ -22,5 +21,4 @@
 | ch5-b.jpg | 第5章 | たたんだ服を持つ手 | https://www.pexels.com/photo/7282428/ |
 | ch5-c.jpg | 第5章 | 和の玄関と靴棚 | https://www.pexels.com/photo/4607773/ |
 | end-a.jpg | おわりに | 窓辺のキャンドル | https://www.pexels.com/photo/1405520/ |
-| letter.jpg | 手紙の章 | 押し花の封筒と手紙 | https://www.pexels.com/photo/10866615/ |
 
