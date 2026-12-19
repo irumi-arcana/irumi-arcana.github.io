@@ -491,3 +491,12 @@ p, h1, h2 { word-break: auto-phrase; }
 .toc-list a::after { color: var(--rose); }
 .tag-shift { background: var(--ai); border-color: var(--ai); }
 .chat { background: #b6a6cf; }
+
+/* v5 */
+.gift-label{display:inline-block;font-size:.78rem;letter-spacing:.2em;color:#fff;background:var(--ai);padding:.2rem 1rem;border-radius:999px;margin-bottom:.9rem !important;}
+ul.keyword-note{list-style:none;margin:1.4rem 0 0;padding:1.1rem 0 0;border-top:1px solid rgba(176,144,79,.35);text-align:left;font-size:.84rem;line-height:1.9;color:var(--sumi-soft);}
+ul.keyword-note li{position:relative;padding-left:1.1em;}
+ul.keyword-note li+li{margin-top:.5em;}
+ul.keyword-note li::before{content:"・";position:absolute;left:0;color:var(--gold);}
+.free-card .cta{margin-top:2.2rem;}
+.sec-free{padding-bottom:5rem;}

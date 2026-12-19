@@ -12,7 +12,7 @@ window.CONFIG = {
      画像・CSS・JSを差し替えたら、ここの数字を1つ増やしてください。
      ブラウザ（LINE内のブラウザも）に残っている古い画像ではなく、新しい画像が読み込まれます。
      ※ index.html の style.css / config.js / main.js の「?v=」も同じ数字にそろえてください。 */
-  version: 4,
+  version: 5,
 
   /* ---- ブランド ---- */
   brand: {
@@ -43,12 +43,12 @@ window.CONFIG = {
 
   /* ---- 無料ワンポイント鑑定 ----
      keyword : LINEに送ってもらうキーワード
-     note    : 補足（返信までの目安・受付条件など）。★未定。
+     note    : 「ご縁」の下の箇条書き。1行＝1項目（「\n」で区切る）。
                不要なら '' （空文字）にすると非表示になります。 */
   freeReading: {
     name: '無料ワンポイント鑑定',
     keyword: 'ご縁',
-    note: '無料鑑定では、カードを1枚引いて、あなたの今の状況を占います。\n「ご縁」と送っていただくと、ヒアリングシートをお送りします。\n今のあなたの状況をまとめてお送りいただければ、その内容をもとに鑑定します。'
+    note: '無料鑑定では、カードを1枚引いて、今のあなたの状況を占います。\n「ご縁」と送っていただくと、ヒアリングシートをお送りします。\n今のあなたの状況をまとめてお送りいただくと、その内容をもとに鑑定します。'
   },
 
   /* ---- ボタン ---- */
@@ -63,13 +63,11 @@ window.CONFIG = {
   images: {
     fv: 'assets/img/fv.jpg',
     intro: { a: 'assets/img/intro-a.jpg' },
-    ch1: { a: 'assets/img/ch1-a.jpg' },        // ほかにLINE風トークのイメージ（HTML）
     ch2: { a: 'assets/img/ch2-a.jpg', b: 'assets/img/ch2-b.jpg', c: 'assets/img/ch2-c.jpg' },
     ch3: { a: 'assets/img/ch3-a.jpg' },        // ほかにLINE風トークのイメージ（HTML）
     chatGift: 'assets/img/chat-gift.jpg',                                   // 第3章トーク内の写真（ぼかして表示）
     ch4: { a: 'assets/img/ch4-a.jpg', b: 'assets/img/ch4-b.jpg', c: 'assets/img/ch4-c.jpg' },
     ch5: { a: 'assets/img/ch5-a.jpg', b: 'assets/img/ch5-b.jpg', c: 'assets/img/ch5-c.jpg' },
-    end: 'assets/img/end-a.jpg',
-    letter: 'assets/img/letter.jpg'
+    end: 'assets/img/end-a.jpg'
   }
 };

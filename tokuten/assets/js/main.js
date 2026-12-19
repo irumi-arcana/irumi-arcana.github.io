@@ -36,6 +36,13 @@
     el.innerHTML = fill(v).split('\n').map(esc).join('<br>');
   });
 
+  // 箇条書き（「\n」で区切った行を1項目ずつ）
+  $$('[data-cfg-list]').forEach(function (el) {
+    var v = get(el.getAttribute('data-cfg-list'));
+    if (!v) { el.hidden = true; return; }
+    el.innerHTML = fill(v).split('\n').map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('');
+  });
+
   // リンク
   $$('[data-cfg-href]').forEach(function (el) {
     var v = get(el.getAttribute('data-cfg-href'));
