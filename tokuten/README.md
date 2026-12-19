@@ -23,7 +23,7 @@ tokuten/
    ├─ js/config.js       ★可変値（タイトル・LINE URL・キーワード・ボタン文言・画像パス）
    ├─ js/main.js         CONFIGの反映・画像の読み込み・フェードイン
    ├─ css/style.css      デザイン
-   └─ img/               写真20枚（出典は img/CREDITS.md）
+   └─ img/               写真（出典は img/CREDITS.md）
 ```
 
 ## プレビュー
