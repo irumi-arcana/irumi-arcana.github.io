@@ -18,10 +18,11 @@ window.CONFIG = {
   /* ---- 特典ページ本体 ---- */
   gift: {
     badge: '公式LINE登録特典',
+    lead: 'イルミが鑑定で見てきた',   // タイトルの上の小さな一行
     // 特典タイトル。改行したい位置は「\n」で区切ってください
-    title: 'イルミが鑑定で見てきた、\n大切にされる女性に\n共通する5つのこと',
+    title: '愛される女性に\n共通する5つのこと',
     // <title> タグ（ブラウザのタブ・LINEで共有したときの表示）に使う1行版
-    pageTitle: 'イルミが鑑定で見てきた、大切にされる女性に共通する5つのこと',
+    pageTitle: '愛される女性に共通する5つのこと｜イルミ',
     subcopy: 'ご登録、ありがとうございます。\n寒い夜のおともに、\nイルミからの小さな贈りものです。'
   },
 
@@ -54,9 +55,10 @@ window.CONFIG = {
   images: {
     fv: 'assets/img/fv.jpg',
     intro: { a: 'assets/img/intro-a.jpg', b: 'assets/img/intro-b.jpg' },
-    ch1: { a: 'assets/img/ch1-a.jpg', b: 'assets/img/ch1-b.jpg', c: 'assets/img/ch1-c.jpg' },
+    ch1: { a: 'assets/img/ch1-a.jpg', c: 'assets/img/ch1-c.jpg' },        // b はLINE風トークのイメージ（HTML）
     ch2: { a: 'assets/img/ch2-a.jpg', b: 'assets/img/ch2-b.jpg', c: 'assets/img/ch2-c.jpg' },
-    ch3: { a: 'assets/img/ch3-a.jpg', b: 'assets/img/ch3-b.jpg', c: 'assets/img/ch3-c.jpg' },
+    ch3: { a: 'assets/img/ch3-a.jpg', c: 'assets/img/ch3-c.jpg' },        // b はLINE風トークのイメージ（HTML）
+    chatGift: 'assets/img/chat-gift.jpg',                                   // 第3章トーク内の写真（ぼかして表示）
     ch4: { a: 'assets/img/ch4-a.jpg', b: 'assets/img/ch4-b.jpg', c: 'assets/img/ch4-c.jpg' },
     ch5: { a: 'assets/img/ch5-a.jpg', b: 'assets/img/ch5-b.jpg', c: 'assets/img/ch5-c.jpg' },
     end: 'assets/img/end-a.jpg',
