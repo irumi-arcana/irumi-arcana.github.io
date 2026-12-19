@@ -48,6 +48,7 @@
   // 画像：ファイルがあれば差し替え、なければプレースホルダのまま
   $$('[data-img]').forEach(function (el) {
     var src = get(el.getAttribute('data-img'));
+    if (src && C.version) src += (src.indexOf('?') < 0 ? '?' : '&') + 'v=' + C.version;
     el.setAttribute('data-label', el.getAttribute('data-label') || src || '');
     if (!src) return;
     var img = new Image();
