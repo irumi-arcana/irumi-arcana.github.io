@@ -300,6 +300,34 @@
   .btn-insta { background: #fff; }
   .to-top { background: rgba(255,255,255,.92); }
   .voices { border-left-color: #b79fd3; }
+
+  /* ===== 読みやすさ調整（文字を一段大きく・文節で改行） ===== */
+  body { word-break: keep-all; overflow-wrap: anywhere; line-break: strict; -webkit-text-size-adjust: 100%; }
+  .prose p, .prose blockquote, .checks li, .gift p { word-break: keep-all; overflow-wrap: anywhere; }
+  .prose p { font-size: 1.06rem; line-height: 2.05; }
+  .prose blockquote { font-size: 1.08rem; }
+  .prose .lead { font-size: 1.25rem; }
+  .welcome { font-size: 1.04rem; }
+  .tap { font-size: 1rem; }
+  .ch-no, .ch-no .en { font-size: .95rem; }
+  .ch-title { font-size: 1.4rem; text-wrap: balance; }
+  .title-block h2 { font-size: 1.55rem; text-wrap: balance; }
+  .title-block .by { font-size: .95rem; }
+  .checks li { font-size: 1.02rem; }
+  .checks .label { font-size: .95rem; }
+  .voices p { font-size: 1.02rem; }
+  .profile .sub { font-size: .92rem; }
+  .profile p.text { font-size: 1rem; }
+  .chips span { font-size: .88rem; }
+  .label { font-size: .88rem; }
+  summary { font-size: 1.02rem; }
+  details p { font-size: .97rem; }
+  .notes { font-size: .92rem; }
+  .btn { font-size: 1.02rem; }
+  footer { font-size: .85rem; }
+  main { padding-left: 22px; padding-right: 22px; }
+  .hero { margin: 0 -22px; }
+  @media (max-width: 360px) { .prose p { font-size: 1rem; } .tate-main { font-size: 2.1rem; } }
 </style>
 </head>
 <body>
@@ -319,7 +347,7 @@
   <header class="hero" id="top">
     <div class="hero-body">
       <div class="tate-wrap">
-        <p class="tate tate-sub">鑑定が<wbr>届く前に</p>
+        <p class="tate tate-sub">鑑定が<wbr>届く<wbr>前に</p>
         <div class="spark-line" aria-hidden="true">✦</div>
         <h2 class="tate tate-main gold-text">聞いてほしい<br>お話</h2>
       </div>
@@ -329,9 +357,9 @@
         <h1>イルミ<span>|</span>ご縁を<wbr>結ぶ<wbr>霊視占い</h1>
       </div>
 
-      <p class="welcome">無料鑑定に<wbr>お申し込みいただき、<br>本当に<wbr>ありがとうございます。<br>鑑定が<wbr>届く前に、<br>読んでおいてほしい<wbr>お話があります。</p>
+      <p class="welcome">無料鑑定に<wbr>お申し込みいただき、<br>本当に<wbr>ありがとう<wbr>ございます。<br>鑑定が<wbr>届く<wbr>前に、<br>読んで<wbr>おいてほしい<wbr>お話が<wbr>あります。</p>
 
-      <p class="tap">よろしければ<wbr>最後まで<wbr>読んでみてくださいね</p>
+      <p class="tap">よろしければ<wbr>最後まで<wbr>読んで<wbr>みてくださいね</p>
     </div>
   </header>
 
@@ -345,187 +373,117 @@
     </div>
     <figure class="plate person">
       <div class="art photo-art">
-        <img src="../images/kokoro-1.jpg" alt="夜、ソファでスマホの鑑定メッセージを静かに読む女性" width="1200" height="900" loading="lazy" onerror="this.closest('figure').remove()">
+        <img src="../images/kokoro-1.jpg" alt="夜、ソファでスマホの鑑定メッセージを静かに読む女性" width="1200" height="900" onerror="this.closest('figure').remove()">
       </div>
     </figure>
     <div class="prose">
-      <p>鑑定は、ただ読むだけのものではありません。<span class="hl">今のあなたが、どんな心の状態で受け取るか</span>によって、届き方が変わるものです。</p>
-      <p>不安なまま読むと、本当は必要な一文ほど怖くなって、読み飛ばしてしまうことがあります。</p>
-      <blockquote>これは、私のことじゃないかも。<br>信じたいけど、やっぱり怖い。<br>どうせ私だけ、変われない。</blockquote>
-      <p>そうやって、受け取る前に心を閉じてしまうことがあるのです。</p>
-      <p>だから今日は、鑑定が届く前に、<span class="gd">あなたの心を少しだけ整えるお話</span>をします。</p>
+      <p>鑑定は、<wbr>ただ<wbr>読むだけの<wbr>ものではありません。<span class="hl">どんな<wbr>心の<wbr>状態で<wbr>受け取るか</span>で、<wbr>届き方が<wbr>変わります。</p>
+      <p>不安なまま<wbr>読むと、<wbr>本当に<wbr>必要な<wbr>一文ほど<wbr>怖くなって、<wbr>読み飛ばしてしまうことが<wbr>あります。</p>
+      <blockquote>これは、<wbr>私の<wbr>ことじゃないかも。<br>信じたいけど、<wbr>やっぱり<wbr>怖い。<br>どうせ<wbr>私だけ、<wbr>変われない。</blockquote>
+      <p>だから<wbr>鑑定が<wbr>届く<wbr>前に、<span class="gd">心を<wbr>少しだけ<wbr>整える<wbr>お話</span>を<wbr>させてください。</p>
     </div>
   </section>
 
   <!-- ===== 1 ===== -->
   <article class="chapter fade" id="ch1">
     <p class="ch-no"><span class="en">Chapter One</span>その<wbr>一</p>
-    <h2 class="ch-title gold-text">今、<wbr>少し<wbr>不安に<br>なっていませんか？</h2>
-    <figure class="plate">
-      <div class="art photo-art">
-        <img src="../images/key5.jpg" alt="キャンドルのそばで、ひとり膝を抱えて悩む女性" width="1200" height="900" loading="lazy">
-      </div>
-    </figure>
+    <h2 class="ch-title gold-text">その<wbr>不安は、<br>弱さではありません</h2>
     <div class="prose">
-      <blockquote>無料だけど、ちゃんと見てもらえるのかな。<br>テンプレートみたいな鑑定じゃないのかな。<br>私だけ、適当に返されるんじゃないかな。<br>変わりたいけど、また変われなかったらどうしよう。</blockquote>
-      <p>本当は、少し期待している。でも、期待してまた傷つくのが怖い。</p>
-      <p>変わりたい気持ちはあるのに、「私には無理かもしれない」「どうせ今回も変われないかもしれない」。そう思ってしまう自分もいる。</p>
+      <blockquote>無料だけど、<wbr>ちゃんと<wbr>見て<wbr>もらえるのかな。<br>テンプレートみたいな<wbr>鑑定じゃないかな。<br>私だけ、<wbr>適当に<wbr>返されないかな。<br>また<wbr>変われなかったら、<wbr>どうしよう。</blockquote>
+      <p>本当は<wbr>少し<wbr>期待している。<wbr>でも、<wbr>期待してまた<wbr>傷つくのが<wbr>怖い。<br>変わりたいのに、<wbr>「私には<wbr>無理かもしれない」と<wbr>思ってしまう<wbr>自分も<wbr>いる。</p>
       <p class="lead gold-text">大丈夫ですよ。</p>
-      <p>その不安は、あなたが弱いから出ているものではありません。<br><span class="hl">それだけ今まで、ひとりで抱えてきたということ。</span><br>それだけ本気で、自分の人生を変えたいと思っているということです。</p>
-      <p>私は、あなたを怖がらせたいわけでも、無理やり信じさせたいわけでもありません。<br>私がしたいのは、<span class="gd">今のあなたに必要な言葉を、あなたが受け取れる形で届けること</span>。それだけなのです。</p>
+      <p>その<wbr>不安は、<span class="hl">それだけ<wbr>長い<wbr>あいだ、<wbr>ひとりで<wbr>抱えてきた<wbr>証</span>です。<br>そして、<wbr>本気で<wbr>人生を<wbr>変えたいと<wbr>思っている<wbr>証でもあります。</p>
+      <p>私は、<wbr>あなたを<wbr>怖がらせたいわけでも、<wbr>無理に<wbr>信じさせたいわけでもありません。<br><span class="gd">今の<wbr>あなたに<wbr>必要な<wbr>言葉を、<wbr>受け取れる<wbr>形で<wbr>届けたい</span>。<wbr>それだけです。</p>
     </div>
   </article>
 
   <!-- ===== 2 ===== -->
   <article class="chapter fade" id="ch2">
     <p class="ch-no"><span class="en">Chapter Two</span>その<wbr>二</p>
-    <h2 class="ch-title gold-text">動くタイミングと、<br>整えるタイミング</h2>
+    <h2 class="ch-title gold-text">本音を<wbr>飲み込んできた<br>私の<wbr>話</h2>
     <div class="prose">
-      <p>人には、<span class="hl">動くタイミング</span>と、<span class="hl">立ち止まって整えるタイミング</span>があります。</p>
-      <p>けれど多くの人は、止まるべきときに無理をして動いてしまったり、本当は進むときなのに、過去の傷や思い込みに引っ張られて動けなくなってしまいます。</p>
-      <p>頑張り方が間違っているのではありません。あなたが足りないのでもありません。<br><span class="gd">動くタイミングと、心の設定がずれているだけ</span>です。</p>
-      <p>星の流れは、あなたを置いていくためにあるものではありません。<br>あなたが本来の流れに戻るための、合図なのです。</p>
+      <p>私は<wbr>昔から、<wbr>「ちゃんと<wbr>している<wbr>子」で<wbr>いようと<wbr>していました。<br>泣きたい<wbr>ときも笑って、<wbr>傷ついていても<wbr>「大丈夫」と<wbr>答える<wbr>子でした。</p>
+      <p>人に<wbr>合わせていれば、<wbr>嫌われない。<wbr>本音を<wbr>出さなければ、<wbr>傷つかない。<wbr>期待しなければ、<wbr>裏切られない。<br>そうやって<wbr>自分を<wbr>守る<wbr>つもりで、<wbr>少し<wbr>ずつ<wbr>自分を<wbr>消していきました。</p>
+      <p>でも、<wbr>消した<wbr>本音は<wbr>なくなりません。<wbr>心の<wbr>奥に<wbr>残って、<span class="hl">人生を<wbr>動かす<wbr>「設定」</span>に<wbr>なります。</p>
+      <blockquote>私は<wbr>選ばれない。<br>私は<wbr>大切に<wbr>されない。<br>本音を<wbr>出したら<wbr>嫌われる。<br>どうせ最後は<wbr>ひとりに<wbr>なる。</blockquote>
+      <p>幸せに<wbr>なりたいのに、<wbr>直前で<wbr>怖くなる。<wbr>大切に<wbr>されたいのに、<wbr>大切に<wbr>してくれない<wbr>人に<wbr>合わせてしまう。<wbr>変わりたいのに、<wbr>最後の<wbr>一歩が<wbr>踏み出せない。<br>昔の<wbr>私は、<wbr>この<wbr>思い込みに<wbr>ずっと<wbr>動かされていました。</p>
     </div>
   </article>
 
   <!-- ===== 3 ===== -->
   <article class="chapter fade" id="ch3">
     <p class="ch-no"><span class="en">Chapter Three</span>その<wbr>三</p>
-    <h2 class="ch-title gold-text">少しだけ、<br>私の話を<wbr>させてください</h2>
-    <figure class="plate">
-      <div class="art photo-art">
-        <img src="../images/key2.jpg" alt="暗闇に灯る一本のキャンドル" width="1200" height="900" loading="lazy">
-      </div>
-    </figure>
+    <h2 class="ch-title gold-text">あなたにも、<br>似た<wbr>ことは<wbr>ありませんか？</h2>
+    <div class="card checks">
+      <ul>
+        <li>頑張っているのに、<wbr>報われない</li>
+        <li>人には<wbr>優しいのに、<wbr>自分には<wbr>厳しい</li>
+        <li>「大丈夫」と<wbr>言いながら、<wbr>もう<wbr>限界が<wbr>近い</li>
+        <li>愛される<wbr>ほど、<wbr>怖くなる</li>
+        <li>受け取る<wbr>直前で、<wbr>遠慮してしまう</li>
+        <li>心の<wbr>どこかで<wbr>「私なんて」と<wbr>思ってしまう</li>
+      </ul>
+    </div>
     <div class="prose">
-      <p>私は昔から、「ちゃんとしている子」でいようとしていました。<br>空気を読んで、泣きたいときも笑って、本当は傷ついているのに「大丈夫」と答える子でした。</p>
-      <p>でも本当は、全然大丈夫じゃなかった。</p>
-      <p>人に合わせていれば、嫌われない。本音を出さなければ、傷つかない。期待しなければ、裏切られない。<br>そうやって自分を守っているつもりで、少しずつ自分を消していきました。</p>
-      <p>でも、消した本音はなくなるわけではありません。心の奥に残り、<span class="hl">潜在意識の中で、人生を動かす「設定」</span>になります。</p>
-      <blockquote>私は選ばれない。<br>私は大切にされない。<br>本音を出したら嫌われる。<br>どうせ最後はひとりになる。</blockquote>
-      <p>昔の私は、この思い込みにずっと動かされていました。</p>
-      <p>幸せになりたいのに、幸せになる直前で怖くなる。<br>大切にされたいのに、大切にしてくれない人に合わせてしまう。<br>変わりたいのに、最後の一歩が踏み出せない。</p>
+      <p>ひとつでも<wbr>当てはまっても、<wbr>あなたが<wbr>弱いからでも、<wbr>努力が<wbr>足りないからでもありません。</p>
+      <p><span class="hl">過去の<wbr>傷から<wbr>生まれた<wbr>思い込みが、<wbr>まだ<wbr>あなたを<wbr>守ろうと<wbr>しているだけ</span>です。<br>その<wbr>守り方が、<wbr>今の<wbr>あなたの<wbr>幸せに<wbr>合わなくなっているから、<wbr>苦しくなるのです。</p>
+      <p>人には、<wbr>動く<wbr>ときと、<wbr>止まって<wbr>整える<wbr>ときが<wbr>あります。<br>頑張り方が<wbr>間違っているのではなく、<span class="gd">タイミングと<wbr>心の<wbr>設定が、<wbr>少しずれているだけ</span>です。</p>
+      <p>星の<wbr>流れは、<wbr>あなたを<wbr>置いていく<wbr>ための<wbr>ものではありません。<wbr>本来の<wbr>流れに<wbr>戻る<wbr>ための<wbr>合図です。</p>
     </div>
   </article>
 
   <!-- ===== 4 ===== -->
   <article class="chapter fade" id="ch4">
     <p class="ch-no"><span class="en">Chapter Four</span>その<wbr>四</p>
-    <h2 class="ch-title gold-text">あなたにも、<br>似たことは<wbr>ありませんか？</h2>
-    <div class="card checks">
-      <ul>
-        <li>頑張っているのに、報われない</li>
-        <li>人には優しくできるのに、自分にはずっと厳しい</li>
-        <li>「大丈夫」と言いながら、本当はもう限界が近い</li>
-        <li>愛されたいのに、愛されるほど怖くなる</li>
-        <li>受け取りたいのに、受け取る直前で遠慮してしまう</li>
-        <li>心のどこかで「私なんて」と思ってしまう</li>
-      </ul>
-    </div>
+    <h2 class="ch-title gold-text">打ち明けた<wbr>ことは、<br>大きな<wbr>一歩です</h2>
+    <figure class="plate person">
+      <div class="art photo-art">
+        <img src="../images/kokoro-2.jpg" alt="スマホを手に、メッセージを送るか迷っている女性" width="1200" height="900" onerror="this.closest('figure').remove()">
+      </div>
+    </figure>
     <div class="prose">
-      <p>もし少しでも当てはまるなら、覚えていてください。</p>
-      <p>それは、あなたが弱いからではありません。努力が足りないからでもありません。<br><span class="hl">過去の傷から生まれた思い込みが、まだあなたを守ろうとしているだけ</span>です。</p>
-      <p>ただ、その守り方が、今のあなたの幸せには合わなくなっている。<br>だから、苦しくなるのです。</p>
+      <blockquote>こんな<wbr>ことで<wbr>相談していいのかな。<br>私なんかが<wbr>見て<wbr>もらっていいのかな。</blockquote>
+      <p>本当に<wbr>苦しい<wbr>人ほど、<wbr>最初の<wbr>一言が<wbr>言えません。<wbr>昔の<wbr>私も、<wbr>そうでした。</p>
+      <p>だから、<wbr>あなたが<wbr>悩みを<wbr>言葉に<wbr>して<wbr>送ってくれた<wbr>こと。<br><span class="hl">それは、<wbr>とても<wbr>大きな<wbr>一歩</span>です。</p>
+      <p>ずっと<wbr>ひとりで<wbr>抱えて、<wbr>「大丈夫」と<wbr>言い続けてきた<wbr>人が、<wbr>はじめて<wbr>誰かに<wbr>打ち明けた。</p>
+      <p class="lead gold-text">あなたは<wbr>もう、<br>これまでの<wbr>繰り返しの<wbr>輪から<br>抜け出しはじめています。</p>
+      <p>鑑定が<wbr>届く<wbr>前から、<wbr>流れは<wbr>少し<wbr>ずつ<wbr>変わり<wbr>はじめているのです。</p>
+      <p>だから<wbr>私は、<wbr>無料鑑定も<wbr>おひとりずつ<wbr>見ています。<br>申し込んでくれた<wbr>タイミング、<wbr>選んだ<wbr>悩み、<wbr>言葉に<wbr>しきれなかった<wbr>迷い、<wbr>何度も<wbr>繰り返している<wbr>テーマ、<wbr>今の<wbr>天体の<wbr>流れ。<wbr>それを<wbr>見ながら<wbr>書くので、<wbr>少し<wbr>お待たせする<wbr>ことが<wbr>あります。</p>
+      <p>早く<wbr>返す<wbr>ことより、<span class="gd">あなたに<wbr>必要な<wbr>言葉を<wbr>薄くしない<wbr>こと</span>を<wbr>大切に<wbr>しています。</p>
+      <p>私は、<wbr>あなたを<wbr>「無料の<wbr>一件」と<wbr>して<wbr>扱いません。<br>無料だから<wbr>軽いのではありません。<wbr>最初の<wbr>一歩だからこそ、<wbr>大切に<wbr>しています。</p>
     </div>
   </article>
 
   <!-- ===== 5 ===== -->
   <article class="chapter fade" id="ch5">
     <p class="ch-no"><span class="en">Chapter Five</span>その<wbr>五</p>
-    <h2 class="ch-title gold-text">無料鑑定は、<br>入り口の前で<wbr>止まっている<wbr>人のための<wbr>場所</h2>
-    <figure class="plate person">
-      <div class="art photo-art">
-        <img src="../images/kokoro-2.jpg" alt="スマホを手に、メッセージを送るか迷っている女性" width="1200" height="900" loading="lazy" onerror="this.closest('figure').remove()">
-      </div>
-    </figure>
+    <h2 class="ch-title gold-text">当てるだけで<br>終わらない<wbr>鑑定</h2>
     <div class="prose">
-      <p>私も昔、誰にも本音を言えませんでした。</p>
-      <p>苦しいのに「大丈夫」と言ってしまう。本当は助けてほしいのに、迷惑だと思われるのが怖くて言えない。<br>誰かに話したいのに、「重いかな」「変だと思われるかな」「嫌われるかな」と考えて、結局ひとりで抱え込んでしまう。<br>そんな時間がありました。</p>
-      <p>だから、わかるのです。<span class="hl">本当に苦しい人ほど、最初から強く相談なんてできない</span>ということが。</p>
-      <blockquote>こんなことで相談していいのかな。<br>私なんかが見てもらっていいのかな。<br>無料で申し込んだだけなのに、ちゃんと見てもらえるのかな。</blockquote>
-      <p>そうやって、入り口の前で止まってしまう。昔の私が、そうだったから。</p>
-      <p>だから私は、無料鑑定をただの無料プレゼントだとは思っていません。<br><span class="gd">入り口の前で止まっている人が、最初の一言を受け取るための場所</span>だと思っています。</p>
-      <p class="lead gold-text">あなたのせいじゃない。<br>その思い込みは、<wbr>もう手放していい。<br>ここから、<wbr>変わっていける。</p>
-      <p>たったそれだけで、心が少しほどける人がいます。</p>
-    </div>
-  </article>
-
-  <!-- ===== 6 ===== -->
-  <article class="chapter fade" id="ch6">
-    <p class="ch-no"><span class="en">Chapter Six</span>その<wbr>六</p>
-    <h2 class="ch-title gold-text">私が<wbr>当てるだけの<br>鑑定をしない理由</h2>
-    <figure class="plate">
-      <div class="art photo-art">
-        <img src="../images/key6.jpg" alt="キャンドルとタロットカード" width="1200" height="900" loading="lazy">
-      </div>
-    </figure>
-    <div class="prose">
-      <p>そこから私は、心の仕組みを本気で学びはじめました。<br>心理のこと、色と感情の関係、体とエネルギーの巡り。そして潜在意識、言霊、引き寄せ、波動、天体の流れ、開運の流れ。</p>
-      <p>人が現実を変える前に、どこで止まり、どこから動き出すのか。それを何度も見てきました。</p>
-      <p>心の構造、感情の反応、体に出るサイン、言葉が現実に与える影響、天体の流れが心や運にどう影響するのか。<br>そして<span class="hl">これまで数百人の方を鑑定してきた現場の感覚</span>。その全部を通して、あなたに言葉を届けています。</p>
-      <p>でも、私が本当に大切にしているのは、数字ではありません。<span class="gd">鑑定を受けた方が、自分の人生をもう一度信じはじめる瞬間</span>です。</p>
+      <p>心理、<wbr>色と<wbr>感情、<wbr>体と<wbr>エネルギーの<wbr>巡り、<wbr>潜在意識、<wbr>言霊、<wbr>天体の<wbr>流れ。<br>学んできた<wbr>ことと、<span class="hl">これまで<wbr>数百人の<wbr>方を<wbr>鑑定してきた<wbr>経験</span>を<wbr>通して、<wbr>言葉を<wbr>届けています。</p>
+      <p>人が<wbr>現実を<wbr>変える<wbr>前に、<wbr>どこで<wbr>止まり、<wbr>どこから<wbr>動き出すのか。<wbr>それを<wbr>何度も<wbr>見てきました。</p>
+      <p>私が<wbr>大切に<wbr>しているのは、<wbr>鑑定を<wbr>読んだ<wbr>方が<span class="gd">自分の<wbr>人生を<wbr>もう<wbr>一度<wbr>信じはじめる<wbr>瞬間</span>です。</p>
       <div class="voices">
-        <p>ずっと自分を責めていました。</p>
-        <p>鑑定を読んで、涙が止まりませんでした。</p>
-        <p>本当はもう、答えが出ていたんだと気づきました。</p>
-        <p>私、まだ変われるんだと思いました。</p>
+        <p>ずっと<wbr>自分を<wbr>責めていました。</p>
+        <p>鑑定を<wbr>読んで、<wbr>涙が<wbr>止まりませんでした。</p>
+        <p>本当は<wbr>もう、<wbr>答えが<wbr>出ていたんだと<wbr>気づきました。</p>
+        <p>私、<wbr>まだ<wbr>変われるんだと<wbr>思いました。</p>
       </div>
-      <p>そんな言葉をいただくたびに、「ああ、このために続けてきたんだな」と思います。</p>
-      <p>ただ当てるだけなら、ここまで心は動きません。<br>私が届けたいのは、<span class="hl">あなたの潜在意識の奥にある、まだ言葉になっていない本音</span>です。</p>
+      <p>ただ<wbr>当てるだけなら、<wbr>ここまで<wbr>心は<wbr>動きません。<wbr>私が<wbr>届けたいのは、<span class="hl">あなたの<wbr>奥に<wbr>ある、<wbr>まだ<wbr>言葉に<wbr>なっていない<wbr>本音</span>です。</p>
     </div>
     <div class="card checks look">
-      <p class="label">— 私が鑑定で見ているもの —</p>
+      <p class="label">私が<wbr>鑑定で<wbr>見ている<wbr>もの</p>
       <ul>
-        <li>なぜ、同じことで悩むのか</li>
-        <li>なぜ、大事なところで怖くなるのか</li>
-        <li>なぜ、幸せを望んでいるのに、受け取る直前で止まってしまうのか</li>
-        <li>どんな思い込みが、あなたの人生を小さくしているのか</li>
-        <li>今は動くタイミングなのか、先に整えるタイミングなのか</li>
+        <li>なぜ、<wbr>同じ<wbr>ことで<wbr>悩むのか</li>
+        <li>なぜ、<wbr>大事な<wbr>ところで<wbr>怖くなるのか</li>
+        <li>なぜ、<wbr>幸せを<wbr>受け取る<wbr>直前で<wbr>止まってしまうのか</li>
+        <li>どんな<wbr>思い込みが、<wbr>あなたを<wbr>小さく<wbr>しているのか</li>
+        <li>今は<wbr>動く<wbr>ときか、<wbr>整える<wbr>ときか</li>
       </ul>
     </div>
     <div class="prose">
-      <p>そこまで見て、そこまで言葉にする。それが、私の鑑定です。</p>
-    </div>
-  </article>
-
-  <!-- ===== 7 ===== -->
-  <article class="chapter fade" id="ch7">
-    <p class="ch-no"><span class="en">Chapter Seven</span>その<wbr>七</p>
-    <h2 class="ch-title gold-text">無料鑑定でも、<br>おひとりずつ<wbr>見ています</h2>
-    <div class="prose">
-      <p>同じ文章を全員に送るために、鑑定しているわけではありません。</p>
-      <p>あなたが申し込んでくれたタイミング。選んだ悩み。書いてくれた言葉には出ていない迷い。何度も繰り返しているテーマ。今の天体の流れ。潜在意識に出ているサイン。<br>そういうものを見ながら、<span class="hl">おひとりずつ受け取っています</span>。</p>
-      <p>だから、少しお待たせしてしまうことがあります。<br>でもそれは、あなたを後回しにしているからではありません。早く返すことだけを優先して、<span class="gd">あなたに必要な言葉を薄くしたくないから</span>です。</p>
-      <p>私は、あなたを「無料の一件」として扱いません。<br>だからあなたも、自分の人生を「無料の暇つぶし」として扱わないでください。</p>
-      <p>無料だから軽いのではありません。無料だからこそ、最初の入り口を大切にしています。</p>
-    </div>
-  </article>
-
-  <!-- ===== 8 ===== -->
-  <article class="chapter fade" id="ch8">
-    <p class="ch-no"><span class="en">Chapter Eight</span>その<wbr>八</p>
-    <h2 class="ch-title gold-text">無料鑑定で<wbr>見るもの、<br>その先にあるもの</h2>
-    <div class="prose">
-      <p>ここで、大事なことをお伝えします。</p>
-      <p>無料鑑定は、あなたの人生のすべてを一度で決めつけるものではありません。無料鑑定で見るのは、</p>
-    </div>
-    <div class="card checks">
-      <ul>
-        <li>今のあなたに、まず必要な入り口</li>
-        <li>今いちばん強く出ている思い込み</li>
-        <li>心の奥に残っている本音</li>
-        <li>これ以上、放っておかないほうがいいテーマ</li>
-      </ul>
-    </div>
-    <div class="prose">
-      <p>でも、人の悩みは、ひとつの言葉だけで全部終わるほど浅くはありません。<br>恋愛も、仕事も、お金も、家族も、人間関係も。同じ悩みに見えて、本当の原因は人によって違います。</p>
-      <p>表面では恋愛の悩みに見えても、奥には<span class="hl">「愛されるのが怖い」</span>という設定が残っていることがあります。</p>
-      <p>仕事の悩みに見えても、奥には<span class="hl">「認められたい」「私には価値がない」</span>という思い込みが隠れていることがあります。</p>
-      <p>お金の不安に見えても、奥には<span class="hl">「受け取ってはいけない」</span>というブレーキがかかっていることがあります。</p>
-      <p>人間関係の悩みに見えても、本当は<span class="hl">ずっと本音を飲み込んできた癖</span>が出ていることがあります。</p>
-      <p>だから、無料鑑定を読んで、もしあなたの心が少しでも動いたら——</p>
-      <blockquote>これ、私のことかもしれない。<br>もっと深く知りたい。<br>ここをちゃんと見てもらいたい。</blockquote>
-      <p>そう感じた場所を、<span class="gd">覚えておいてください</span>。</p>
+      <p>人の<wbr>悩みは、<wbr>ひとつの<wbr>言葉で<wbr>全部<wbr>終わる<wbr>ほど<wbr>浅くは<wbr>ありません。<br>表面と<wbr>奥で、<wbr>原因が<wbr>違うことが<wbr>あります。<br>恋愛の<wbr>悩みの<wbr>奥に<span class="hl">「愛されるのが<wbr>怖い」</span>。<wbr>仕事の<wbr>悩みの<wbr>奥に<span class="hl">「私には<wbr>価値が<wbr>ない」</span>。<wbr>お金の<wbr>不安の<wbr>奥に<span class="hl">「受け取ってはいけない」</span>。<wbr>人間関係の<wbr>悩みの<wbr>奥に<span class="hl">「本音を<wbr>飲み込む<wbr>癖」</span>。</p>
+      <p>無料鑑定で<wbr>見るのは、<wbr>今いちばん<wbr>強く<wbr>出ている<wbr>思い込みと、<wbr>心の<wbr>奥の<wbr>本音、<wbr>そして<wbr>まず<wbr>必要な<wbr>入り口です。</p>
+      <p>読んで<wbr>心が<wbr>動いたら、<span class="gd">「これ、<wbr>私の<wbr>ことかも」と<wbr>感じた<wbr>場所</span>を<wbr>覚えて<wbr>おいてください。</p>
     </div>
   </article>
 
@@ -533,28 +491,29 @@
   <section class="ending fade" id="ending">
     <div class="title-block">
       <p class="en">Epilogue</p>
-      <h2 class="gold-text">鑑定が<wbr>届くまでの<wbr>あいだに</h2>
+      <h2 class="gold-text">鑑定が<wbr>届くまでの<br>あいだに</h2>
       <div class="rule">✦</div>
     </div>
-    <figure class="plate">
+    <figure class="plate person">
       <div class="art photo-art">
-        <img src="../images/kokoro-3.jpg" alt="朝の光の中で、スマホを見ながらやわらかく微笑む女性" onerror="this.onerror=null;this.src='../images/key7.jpg'" width="1200" height="900" loading="lazy">
+        <img src="../images/kokoro-3.jpg" alt="朝の光の中で、スマホを見ながらやわらかく微笑む女性" width="1200" height="900" onerror="this.closest('figure').remove()">
       </div>
     </figure>
     <div class="prose">
-      <p>鑑定が届くまでのあいだ、少しだけ肩の力をぬいて、待っていてくださいね。</p>
-      <p>あなたは、過去の傷だけで決まる人ではありません。<br>あなたは、昔の思い込みだけで終わる人ではありません。</p>
-      <p>無料鑑定は、あなたの人生を決めつけるものではありません。<br><span class="hl">あなたが、もう一度自分の本音を聞き直すための入り口</span>です。</p>
-      <p>あなたに今必要な言葉が、ちゃんと届きますように。<br>そしてその言葉を、あなたが怖がらずに受け取れますように。</p>
+      <p>あなたは、<wbr>過去の<wbr>傷だけで<wbr>決まる<wbr>人ではありません。<br>昔の<wbr>思い込みだけで<wbr>終わる<wbr>人でもありません。</p>
+      <p>無料鑑定は、<wbr>人生を<wbr>決めつける<wbr>ものではなく、<span class="hl">もう<wbr>一度、<wbr>自分の<wbr>本音を<wbr>聞き直すための<wbr>入り口</span>です。</p>
+      <p>あなたに<wbr>必要な<wbr>言葉が、<wbr>ちゃんと<wbr>届きますように。<br>そして<wbr>その<wbr>言葉を、<wbr>怖がらずに<wbr>受け取れますように。</p>
+      <p>鑑定が<wbr>届くまで、<wbr>少しだけ肩の<wbr>力を<wbr>ぬいて<wbr>待っていてくださいね。</p>
     </div>
     <div class="farewell">
-      <p class="gold-text">心を込めて、<br>鑑定を<wbr>お届けします。</p>
+      <p class="gold-text">心を<wbr>込めて、<br>鑑定を<wbr>お届けします。</p>
     </div>
     <div class="sign">
       <small>ご縁を<wbr>結ぶ<wbr>霊視占い</small>
       <span class="en">Irumi</span>
     </div>
   </section>
+
   <!-- ===== プロフィール ===== -->
   <section id="profile" class="fade">
     <div class="heading"><p class="en">Profile</p><h2 class="gold-text">イルミに<wbr>ついて</h2><div class="rule">✦</div></div>
@@ -563,9 +522,9 @@
       <h3>イルミ</h3>
       <p class="sub">ご縁を<wbr>結ぶ<wbr>霊視占い<wbr>師</p>
       <div class="chips"><span>霊視タロット</span><span>四柱推命</span><span>波動鑑定</span></div>
-      <p class="text">わたし自身、<wbr>複雑な<wbr>恋愛を<wbr>経験してきました。<wbr>だからこそ、<wbr>誰にも言えない<wbr>恋の<wbr>苦しさが<wbr>わかります。<wbr>あなたの<wbr>波動を<wbr>読み解き、<wbr>否定することなく、<wbr>愛される<wbr>運命へと<wbr>そっと<wbr>導きます。</p>
+      <p class="text">わたし自身、<wbr>複雑な<wbr>恋愛を<wbr>経験してきました。<wbr>だからこそ、<wbr>誰にも<wbr>言えない<wbr>恋の<wbr>苦しさが<wbr>わかります。<wbr>あなたの<wbr>波動を<wbr>読み解き、<wbr>否定する<wbr>ことなく、<wbr>愛される<wbr>運命へと<wbr>そっと<wbr>導きます。</p>
       <p class="label">— こんな<wbr>お悩みに<wbr> —</p>
-      <div class="chips worry"><span>不倫</span><span>浮気</span><span>音信不通</span><span>復縁</span><span>秘密の恋</span></div>
+      <div class="chips worry"><span>不倫</span><span>浮気</span><span>音信不通</span><span>復縁</span><span>秘密の<wbr>恋</span></div>
     </div>
   </section>
 
@@ -573,10 +532,10 @@
   <section id="faq" class="fade">
     <div class="heading"><p class="en">Q &amp; A</p><h2 class="gold-text">よく<wbr>ある<wbr>ご質問</h2><div class="rule">✦</div></div>
     <div class="card">
-      <details><summary>相談内容は<wbr>秘密にして<wbr>もらえますか？</summary><p>はい、<wbr>秘密は<wbr>必ず<wbr>お守りします。<wbr>ご相談内容や<wbr>個人情報を、<wbr>第三者に<wbr><span class="nw">公開・共有</span>することは<wbr>一切ありません。</p></details>
-      <details><summary>既婚者や、<wbr>人に<wbr>言えない<wbr>関係でも<wbr>相談できますか？</summary><p>もちろんです。<wbr>不倫・浮気・秘密の恋など、<wbr>どんな<wbr>ご関係でも<wbr>否定せずに<wbr>お話を<wbr>伺います。</p></details>
-      <details><summary>結果は<wbr>いつ<wbr>届きますか？</summary><p>ご応募順に<wbr>鑑定し、<wbr>公式LINEで<wbr>お届けします。<wbr>たくさんのご応募をいただいているため、<wbr>順番が<wbr>来るまで<wbr>少しだけ<wbr>お待ちください。</p></details>
-      <details><summary>相談内容を<wbr>変更したいです</summary><p>鑑定を<wbr>始める<wbr>前であれば<wbr>変更可能です。<wbr>できるだけ<wbr>早めに<wbr>公式LINEで<wbr>お知らせください。</p></details>
+      <details><summary>相談内容は<wbr>秘密に<wbr>して<wbr>もらえますか？</summary><p>は<wbr>い、<wbr>秘密は<wbr>必ず<wbr>お守りします。<wbr>ご相談内容や<wbr>個人情報を、<wbr>第三者に<span class="nw">公開・共有</span>する<wbr>ことは<wbr>一切ありません。</p></details>
+      <details><summary>既婚者や、<wbr>人に<wbr>言えない<wbr>関係でも<wbr>相談できますか？</summary><p>もちろんです。<wbr>不倫・浮気・秘密の<wbr>恋など、<wbr>どんな<wbr>ご関係でも<wbr>否定せずに<wbr>お話を<wbr>伺います。</p></details>
+      <details><summary>結果は<wbr>いつ<wbr>届きますか？</summary><p>ご応募順に<wbr>鑑定し、<wbr>公式LINEで<wbr>お届けします。<wbr>たくさんの<wbr>ご応募を<wbr>いただいている<wbr>ため、<wbr>順番が<wbr>来るまで<wbr>少しだけ<wbr>お待ちください。</p></details>
+      <details><summary>相談内容を<wbr>変更したいです</summary><p>鑑定を<wbr>始める<wbr>前で<wbr>あれば<wbr>変更可能です。<wbr>できるだけ<wbr>早めに<wbr>公式LINEで<wbr>お知らせ<wbr>ください。</p></details>
     </div>
   </section>
 
@@ -585,9 +544,9 @@
     <div class="heading"><p class="en">Notice</p><h2 class="gold-text">ご注意</h2><div class="rule">✦</div></div>
     <div class="card">
       <ul class="notes">
-        <li>鑑定結果は、<wbr>未来を<wbr>断定するものではありません。</li>
+        <li>鑑定結果は、<wbr>未来を<wbr>断定する<wbr>ものではありません。</li>
         <li>医療・法律・投資などの<wbr>判断は、<wbr>専門家へ<wbr>ご相談ください。</li>
-        <li>ご応募が<wbr>多い<wbr>場合、<wbr>お届けまで<wbr>お時間をいただくことがあります。</li>
+        <li>ご応募が<wbr>多い<wbr>場合、<wbr>お届けまで<wbr>お時間を<wbr>いただく<wbr>ことが<wbr>あります。</li>
       </ul>
     </div>
   </section>
@@ -603,7 +562,7 @@
 
   <footer>
     <span class="en">Irumi</span>
-    © イルミ｜ご縁を<wbr>結ぶ<wbr>霊視占い
+    © イルミ｜ご縁を<wbr>結ぶ<wbr>霊視占い<wbr>
   </footer>
 </main>
 
